@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shree Gokul Shipping Services — EMPTY LIFE Productions</title>
+    <meta name="description"
+        content="Case study: How Empty Life Productions designed and built the Shree Gokul Shipping Services website." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="portfolio.css" />
+</head>
+
+<body>
+
+    <!-- ───── NAVBAR ───── -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar__logo-link"><img src="Untitled-5.png" alt="EMPTY LIFE Productions"
+                class="navbar__logo-img" /></a>
+
+        <ul class="navbar__menu" id="nav-menu">
+            <li><a href="index.html" class="navbar__link">Home</a></li>
+            <li><a href="about.html" class="navbar__link">About</a></li>
+            <li><a href="portfolio.html" class="navbar__link active">Portfolio</a></li>
+            <li><a href="services.html" class="navbar__link">Services</a></li>
+            <li><a href="contact.html" class="navbar__link">Contact</a></li>
+        </ul>
+
+        <a href="contact.html" class="btn btn--dark navbar__cta" id="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            Book a Call
+        </a>
+
+        <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ───── PROJECT HERO ───── -->
+    <section class="project-hero" id="project-hero">
+        <div class="project-hero__text">
+            <h1 class="project-hero__title">Shree Gokul Shipping Services</h1>
+            <p class="project-hero__paragraph">We designed and developed a complete digital presence for Shree Gokul
+                Shipping Services — a logistics brand that needed a clean, professional website to establish credibility
+                and attract new clients. From concept to launch, every element was crafted to reflect reliability,
+                efficiency, and trust.</p>
+            <a href="https://www.shreegokulshipping.com/index.html" class="btn btn--dark">Visit the Website</a>
+        </div>
+        <div class="project-hero__image-wrap">
+            <img src="Shree .png" alt="Shree Gokul Shipping Services preview" class="project-hero__image" />
+        </div>
+    </section>
+
+    <!-- ───── TECH WE USED ───── -->
+    <section class="tech" id="tech">
+        <h2 class="tech__heading">Tech We Used</h2>
+
+        <div class="tech__grid">
+            <!-- Card 1 -->
+            <div class="tech-card">
+                <h3 class="tech-card__title">Languages & Framework</h3>
+                <ul class="tech-card__list">
+                    <li>HTML5 & CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Figma (UI/UX Mockups)</li>
+                </ul>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="tech-card">
+                <h3 class="tech-card__title">Hosting & Development</h3>
+                <ul class="tech-card__list">
+                    <li>Domain Configuration</li>
+                    <li>DNS Setup</li>
+                    <li>Hosting Environment</li>
+                    <li>SSL Security</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── MEET THE TEAM ───── -->
+    <section class="project-team" id="project-team">
+        <div class="project-team__container">
+            <h2 class="project-team__heading">Meet the Team Behind This Project</h2>
+
+            <div class="project-team__grid">
+                <!-- Member 1 -->
+                <div class="project-member">
+                    <img src="Devaa.png" alt="Team Member" class="project-member__image" />
+                    <h3 class="project-member__name">Devaananth</h3>
+                    <p class="project-member__role">Creative Director</p>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="project-member">
+                    <img src="team-placeholder.png" alt="Team Member" class="project-member__image" />
+                    <h3 class="project-member__name">Ratheesh</h3>
+                    <p class="project-member__role">Lead Designer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── FOOTER ───── -->
+    <footer class="footer" id="footer">
+        <p>&copy; 2025 Empty Life Productions. All Rights Reserved</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+            hamburger.classList.toggle('open');
+        });
+
+        document.querySelectorAll('.navbar__link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('open');
+                hamburger.classList.remove('open');
+            });
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.tech-card, .project-member, .project-hero__text, .project-hero__image-wrap').forEach(el => {
+            el.classList.add('reveal');
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>

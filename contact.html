@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — EMPTY LIFE Productions</title>
+    <meta name="description"
+        content="Get in touch with Empty Life Productions. Let's discuss your next project and build something remarkable together." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="contact.css" />
+</head>
+
+<body>
+
+    <!-- ───── NAVBAR ───── -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar__logo-link"><img src="Untitled-5.png" alt="EMPTY LIFE Productions"
+                class="navbar__logo-img" /></a>
+
+        <ul class="navbar__menu" id="nav-menu">
+            <li><a href="index.html" class="navbar__link">Home</a></li>
+            <li><a href="about.html" class="navbar__link">About</a></li>
+            <li><a href="portfolio.html" class="navbar__link">Portfolio</a></li>
+            <li><a href="services.html" class="navbar__link">Services</a></li>
+            <li><a href="contact.html" class="navbar__link active">Contact</a></li>
+            <li class="navbar__mobile-cta-wrap"><a href="contact.html" class="navbar__mobile-cta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    Book a Call
+                </a></li>
+        </ul>
+
+        <a href="contact.html" class="btn btn--dark navbar__cta" id="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            Book a Call
+        </a>
+
+        <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <!-- ───── HERO ───── -->
+    <section class="contact-hero" id="contact-hero">
+        <div class="contact-hero__text">
+            <h1 class="contact-hero__heading">Let's Build Something Together</h1>
+            <p class="contact-hero__paragraph">We believe every great project begins with a conversation. At Empty
+                Life Productions, we take the time to listen, understand your goals, and explore the possibilities. From
+                designing intuitive user experiences and building powerful applications, to shaping brands and driving
+                digital growth — our team is here to transform ideas into realities. Reach out to us today, and let's
+                start creating something remarkable.</p>
+        </div>
+        <div class="contact-hero__illustration">
+            <img src="Imagination-bro.png" alt="Creative collaboration illustration" class="contact-hero__image" />
+        </div>
+    </section>
+
+    <!-- ───── CONTACT SECTION ───── -->
+    <section class="contact-section" id="contact-section">
+        <div class="contact-container">
+
+            <!-- LEFT — FORM -->
+            <div class="contact-form-wrapper">
+                <h2 class="contact-form__title">Send Us a Message</h2>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Name *" required />
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="company" name="company" placeholder="Company" />
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone" />
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email *" required />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" />
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" placeholder="Message *" required></textarea>
+                    </div>
+
+                    <div class="form-status" id="form-status"></div>
+
+                    <button type="submit" class="btn btn--orange contact-form__submit" id="submit-btn">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- RIGHT — CONTACT INFO -->
+            <div class="contact-info">
+                <h2 class="contact-info__title">Get in Touch</h2>
+
+                <div class="contact-info__block">
+                    <div class="contact-info__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F48B45" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="contact-info__label">Visit Us</h3>
+                        <p class="contact-info__text">1H/167 Palpandi Nagar, 4th Street,<br />Thoothukudi - 628008</p>
+                    </div>
+                </div>
+
+                <div class="contact-info__block">
+                    <div class="contact-info__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F48B45" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="contact-info__label">Email Us</h3>
+                        <p class="contact-info__text">
+                            <a href="mailto:contact@emptylifeproductions.in">contact@emptylifeproductions.in</a><br />
+                            <a href="mailto:devaananth357@icloud.com">devaananth357@icloud.com</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-info__block">
+                    <div class="contact-info__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F48B45" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="contact-info__label">Call Us</h3>
+                        <p class="contact-info__text">
+                            <a href="tel:+919566860002">9566860002</a><br />
+                            <a href="tel:+919677045833">9677045833</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-info__block">
+                    <div class="contact-info__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F48B45" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="contact-info__label">Follow Us</h3>
+                        <div class="contact-info__socials">
+                            <a href="https://www.instagram.com/emptylifeproductions?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                                class="social-link" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="YouTube">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13C5.12 19.56 12 19.56 12 19.56s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+                                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ───── FOOTER ───── -->
+    <footer class="footer" id="footer">
+        <p>&copy; 2025 Empty Life Productions. All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // ── Mobile menu ──
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        const overlay = document.getElementById('nav-overlay');
+
+        function toggleMenu() {
+            const isOpen = navMenu.classList.toggle('open');
+            hamburger.classList.toggle('open');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+        }
+
+        function closeMenu() {
+            navMenu.classList.remove('open');
+            hamburger.classList.remove('open');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        hamburger.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', closeMenu);
+        document.querySelectorAll('.navbar__link').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // ── Form Submission ──
+        const form = document.getElementById('contact-form');
+        const statusEl = document.getElementById('form-status');
+        const submitBtn = document.getElementById('submit-btn');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            statusEl.className = 'form-status';
+            statusEl.textContent = '';
+
+            const data = {
+                name: form.name.value.trim(),
+                company: form.company.value.trim(),
+                phone: form.phone.value.trim(),
+                email: form.email.value.trim(),
+                subject: form.subject.value.trim(),
+                message: form.message.value.trim()
+            };
+
+            // Client-side validation
+            if (!data.name || !data.email || !data.message) {
+                statusEl.textContent = 'Please fill in all required fields.';
+                statusEl.classList.add('form-status--error');
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending…';
+
+            try {
+                const res = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                const result = await res.json();
+
+                if (res.ok) {
+                    statusEl.textContent = result.message || 'Message sent successfully!';
+                    statusEl.classList.add('form-status--success');
+                    form.reset();
+                } else {
+                    statusEl.textContent = result.error || 'Something went wrong. Please try again.';
+                    statusEl.classList.add('form-status--error');
+                }
+            } catch {
+                statusEl.textContent = 'Unable to connect. Please try again later.';
+                statusEl.classList.add('form-status--error');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Send Message';
+            }
+        });
+    </script>
+</body>
+
+</html>

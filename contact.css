@@ -1,0 +1,280 @@
+/* ================================================================
+   CONTACT — Supplementary Styles
+   Base styles imported from index.css
+   ================================================================ */
+
+/* ── Contact Hero (2-column: text left, illustration right) ──── */
+.contact-hero {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 0 var(--side-pad) 0;
+    max-width: var(--content-max);
+    margin: 0 auto;
+}
+
+.contact-hero__text {
+    flex: 1 1 55%;
+}
+
+.contact-hero__heading {
+    font-size: clamp(34px, 5vw, 54px);
+    font-weight: 700;
+    line-height: 1.14;
+    margin-bottom: 20px;
+}
+
+.contact-hero__paragraph {
+    font-size: 15px;
+    line-height: 1.85;
+    max-width: 540px;
+    opacity: .85;
+}
+
+.contact-hero__illustration {
+    flex: 1 1 45%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    overflow: hidden;
+}
+
+.contact-hero__image {
+    width: 100%;
+    max-width: 560px;
+    object-fit: cover;
+    mix-blend-mode: darken;
+}
+
+/* ── Contact Section ─────────────────────────────────────────── */
+.contact-section {
+    padding: 16px var(--side-pad) 48px;
+    max-width: var(--content-max);
+    margin: 0 auto;
+}
+
+.contact-container {
+    background: var(--black);
+    color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 56px 52px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 56px;
+}
+
+/* ── Contact Form ────────────────────────────────────────────── */
+.contact-form__title,
+.contact-info__title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: var(--orange);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1.5px solid rgba(255, 255, 255, .2);
+    padding: 14px 4px;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--white);
+    outline: none;
+    transition: border-color var(--transition);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: rgba(255, 255, 255, .45);
+    font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-bottom-color: var(--orange);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.contact-form__submit {
+    margin-top: 12px;
+    padding: 16px 48px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 0 40px 0 40px;
+    width: 100%;
+    justify-content: center;
+    background: var(--orange);
+    color: var(--black);
+    border: 2px solid var(--orange);
+    outline: none;
+    transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.contact-form__submit:hover {
+    background: var(--black);
+    color: var(--orange);
+    border: 2px solid var(--orange);
+    transform: none;
+    box-shadow: none;
+}
+
+.contact-form__submit:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ── Form Status Messages ────────────────────────────────────── */
+.form-status {
+    font-size: 14px;
+    margin-bottom: 8px;
+    min-height: 22px;
+    font-weight: 500;
+}
+
+.form-status--success {
+    color: #4ade80;
+}
+
+.form-status--error {
+    color: #f87171;
+}
+
+/* ── Contact Info ────────────────────────────────────────────── */
+.contact-info__block {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 28px;
+}
+
+.contact-info__icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(244, 139, 69, .12);
+    border-radius: var(--radius-sm);
+}
+
+.contact-info__label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--orange);
+}
+
+.contact-info__text {
+    font-size: 14px;
+    line-height: 1.75;
+    opacity: .8;
+}
+
+.contact-info__text a {
+    color: var(--white);
+    opacity: .8;
+    transition: color var(--transition), opacity var(--transition);
+}
+
+.contact-info__text a:hover {
+    color: var(--orange);
+    opacity: 1;
+}
+
+/* ── Social Links ────────────────────────────────────────────── */
+.contact-info__socials {
+    display: flex;
+    gap: 14px;
+    margin-top: 4px;
+}
+
+.social-link {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(244, 139, 69, .12);
+    color: var(--orange);
+    transition: background var(--transition), transform var(--transition);
+}
+
+.social-link:hover {
+    background: var(--orange);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* ================================================================
+   RESPONSIVE — Tablet (≤ 960px)
+   ================================================================ */
+@media (max-width: 960px) {
+    .contact-hero {
+        gap: 24px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 36px;
+    }
+}
+
+/* ================================================================
+   RESPONSIVE — Mobile (≤ 640px)
+   ================================================================ */
+@media (max-width: 640px) {
+    .contact-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px var(--side-pad) 24px;
+        gap: 16px;
+    }
+
+    .contact-hero__paragraph {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contact-hero__image {
+        max-width: 100%;
+    }
+
+    .contact-section {
+        padding: 8px var(--side-pad) 32px;
+    }
+
+    .contact-container {
+        padding: 32px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-form__title,
+    .contact-info__title {
+        font-size: 22px;
+    }
+}

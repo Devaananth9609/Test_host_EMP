@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio — EMPTY LIFE Productions</title>
+    <meta name="description"
+        content="Explore our portfolio of impactful digital experiences — websites, brands, and creative projects by Empty Life Productions." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="portfolio.css" />
+</head>
+
+<body>
+
+    <!-- ───── NAVBAR ───── -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar__logo-link"><img src="Untitled-5.png" alt="EMPTY LIFE Productions"
+                class="navbar__logo-img" /></a>
+
+        <ul class="navbar__menu" id="nav-menu">
+            <li><a href="index.html" class="navbar__link">Home</a></li>
+            <li><a href="about.html" class="navbar__link">About</a></li>
+            <li><a href="portfolio.html" class="navbar__link active">Portfolio</a></li>
+            <li><a href="services.html" class="navbar__link">Services</a></li>
+            <li><a href="contact.html" class="navbar__link">Contact</a></li>
+            <li class="navbar__mobile-cta-wrap"><a href="contact.html" class="navbar__mobile-cta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    Book a Call
+                </a></li>
+        </ul>
+
+        <a href="contact.html" class="btn btn--dark navbar__cta" id="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            Book a Call
+        </a>
+
+        <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <!-- ───── PORTFOLIO HERO ───── -->
+    <section class="portfolio-hero" id="portfolio-hero">
+        <h1 class="portfolio-hero__heading">Explore how we transform ideas into impactful digital experiences.</h1>
+    </section>
+
+    <!-- ───── PROJECTS GRID ───── -->
+    <section class="projects" id="projects">
+        <div class="projects__grid">
+
+            <!-- Project 1 -->
+            <a href="shree-gokul.html" class="project-card">
+                <img src="Shree .png" alt="Shree Gokul Shipping Services" class="project-card__image" />
+                <h2 class="project-card__name">Shree Gokul Shipping Services</h2>
+            </a>
+
+            <!-- Project 2 -->
+            <a href="empty-life.html" class="project-card">
+                <img src="Empty Life Screen.png" alt="Empty Life Productions" class="project-card__image" />
+                <h2 class="project-card__name">Empty Life Productions</h2>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ───── FOOTER ───── -->
+    <footer class="footer" id="footer">
+        <p>&copy; 2025 Empty Life Productions. All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // Mobile menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        const overlay = document.getElementById('nav-overlay');
+
+        function toggleMenu() {
+            const isOpen = navMenu.classList.toggle('open');
+            hamburger.classList.toggle('open');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+        }
+
+        function closeMenu() {
+            navMenu.classList.remove('open');
+            hamburger.classList.remove('open');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        hamburger.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', closeMenu);
+        document.querySelectorAll('.navbar__link').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // Scroll-reveal animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.project-card').forEach(el => {
+            el.classList.add('reveal');
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>

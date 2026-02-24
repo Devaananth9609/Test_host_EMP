@@ -1,0 +1,318 @@
+/* ================================================================
+   ABOUT PAGE — Supplementary Styles
+   Base styles imported from index.css
+   ================================================================ */
+
+/* ── About Hero ───────────────────────────────────────────────── */
+.about-hero {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 12px var(--side-pad) 16px;
+    max-width: var(--content-max);
+    margin: 0 auto;
+}
+
+.about-hero__text {
+    flex: 1 1 55%;
+}
+
+.about-hero__heading {
+    font-size: clamp(32px, 4.5vw, 48px);
+    font-weight: 700;
+    line-height: 1.18;
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.about-hero__paragraph {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    max-width: 480px;
+    opacity: .85;
+}
+
+.about-hero__illustration {
+    flex: 1 1 45%;
+    display: flex;
+    justify-content: flex-end;
+    overflow: hidden;
+    align-items: center;
+}
+
+.about-hero__illustration img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    display: block;
+    margin-top: -40px;
+    margin-bottom: -50px;
+}
+
+/* ── Principles Section ───────────────────────────────────────── */
+.principles {
+    padding: 8px var(--side-pad) 48px;
+    text-align: center;
+    max-width: var(--content-max);
+    margin: 0 auto;
+}
+
+.principles .pill {
+    margin-bottom: 20px;
+}
+
+.principles__heading {
+    font-size: clamp(26px, 3.5vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 32px;
+}
+
+.principles__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+/* ── Meet the Team ────────────────────────────────────────────── */
+.team {
+    padding: 48px var(--side-pad);
+    text-align: center;
+    max-width: var(--content-max);
+    margin: 0 auto;
+}
+
+.team .pill {
+    margin-bottom: 20px;
+}
+
+.team__heading {
+    font-size: clamp(26px, 3.5vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 32px;
+}
+
+.team__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* ── Team Card ────────────────────────────────────────────────── */
+.team-card {
+    background: var(--black);
+    color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 32px 24px;
+    text-align: center;
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, .22);
+}
+
+.team-card__image {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    display: block;
+    border: 3px solid var(--orange);
+}
+
+.team-card__name {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.team-card__role {
+    font-size: 14px;
+    opacity: .7;
+    margin-bottom: 16px;
+}
+
+.team-card__socials {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.team-card__socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .1);
+    color: var(--white);
+    transition: background var(--transition), transform var(--transition);
+}
+
+.team-card__socials a:hover {
+    background: var(--orange);
+    transform: scale(1.1);
+}
+
+.team-card__socials svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* ── Our Approach ─────────────────────────────────────────────── */
+.approach {
+    padding: 48px var(--side-pad);
+    text-align: center;
+    max-width: var(--content-max);
+    margin: 0 auto;
+}
+
+.approach .pill {
+    margin-bottom: 20px;
+}
+
+.approach__heading {
+    font-size: clamp(26px, 3.5vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 32px;
+}
+
+.approach__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 50px;
+    /* extra space for overlapping badges */
+}
+
+.approach-step {
+    background: transparent;
+    border: 4px solid var(--black);
+    border-radius: var(--radius-md);
+    padding: 60px 32px 40px;
+    text-align: center;
+    position: relative;
+    transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.approach-step:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, .12);
+    background: rgba(0, 0, 0, .05);
+}
+
+/* Large overlapping number badge */
+.approach-step__number {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: var(--black);
+    color: var(--white);
+    font-size: 32px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -45px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .2);
+}
+
+/* Step illustration image */
+.approach-step__image {
+    display: block;
+    max-width: 220px;
+    height: auto;
+    margin: 0 auto 12px;
+}
+
+.approach-step__title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--black);
+}
+
+.approach-step__text {
+    font-size: 14px;
+    line-height: 1.75;
+    opacity: .75;
+    color: var(--black);
+}
+
+/* ================================================================
+   RESPONSIVE — Tablet (≤ 960px)
+   ================================================================ */
+@media (max-width: 960px) {
+    .principles__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .approach__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ================================================================
+   RESPONSIVE — Mobile (≤ 640px)
+   ================================================================ */
+@media (max-width: 640px) {
+
+    /* About Hero */
+    .about-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 24px var(--side-pad) 28px;
+        gap: 16px;
+    }
+
+    .about-hero__paragraph {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .about-hero__illustration img {
+        max-width: 320px;
+        margin-top: -20px;
+        margin-bottom: -30px;
+    }
+
+    /* Grids */
+    .principles__grid,
+    .team__grid,
+    .approach__grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Team card */
+    .team-card__image {
+        width: 120px;
+        height: 120px;
+    }
+
+    /* Approach steps */
+    .approach-step {
+        padding: 56px 20px 32px;
+    }
+
+    .approach-step__number {
+        width: 72px;
+        height: 72px;
+        font-size: 26px;
+        top: -36px;
+    }
+}
